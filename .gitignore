@@ -1,0 +1,40 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Temporários do Excel (arquivo aberto)
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+
+# Arquivos temporários gerais
+*.tmp
+*.temp
+*.bak
+
+# Sistemas operacionais
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Streamlit
+.streamlit/secrets.toml
